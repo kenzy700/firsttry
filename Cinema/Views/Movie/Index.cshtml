@@ -1,0 +1,40 @@
+﻿@model List<Movies>
+<h2>
+	Movies
+</h2>
+<form asp-action="Index" method="get">
+	<input name="name" />
+	<button type="submit">save</button>
+</form>
+<a asp-action="Create">Create</a>
+<table class="table">
+	<thead>
+	<th>Title</th>
+	<th>Movieid</th>
+	<th>Duration</th>
+	<th>Genre</th>
+	<th>releaseyear</th>
+	<th>Actions</th>
+	</thead>
+	<tbody>
+		@foreach (var a in Model)
+		{
+			<tr>
+				<td>@a.Title</td>
+				<td>@a.MoviesId</td>
+				<td>@a.Duration</td>
+				<td>@a.Genre</td>
+				<td>@a.RealeseYear</td>
+				<td>
+					<a asp-action="Edit" asp-route-id="@a.MoviesId">Edit</a>
+				</td>
+				<td>
+					<a asp-action="Delete" asp-route-id="@a.MoviesId">Delete</a>
+				</td>
+				<td>
+					<a asp-action="Details" asp-route-id="@a.MoviesId">Details</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>

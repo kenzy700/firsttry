@@ -1,0 +1,33 @@
+﻿@model List<Hall>
+<h2>
+	users
+</h2>
+<a asp-action="Create">Create</a>
+<table class="table">
+	<thead>
+	<th>Name</th>
+	<th>HallId</th>
+	<th>Capacity</th>
+	<th>Actions</th>
+	</thead>
+	<tbody>
+		@foreach (var a in Model)
+		{
+			<tr>
+				<td>@a.Name</td>
+				<td>@a.HallId</td>
+				<td>@a.Capacity</td>
+				
+				<td>
+					<a asp-action="Edit" asp-route-id="@a.HallId">Edit</a>
+				</td>
+				<td>
+					<a asp-action="Delete" asp-route-id="@a.HallId">Delete</a>
+				</td>
+				<td>
+					<a asp-action="Details" asp-route-id="@a.HallId">Details</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>

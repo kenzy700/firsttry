@@ -1,0 +1,33 @@
+﻿@model Cinema.ViewModel.BookingVM
+<form method="post" asp-action="Create">
+	<div>
+		<input asp-for="BookingId" type="hidden" />
+		<label>BokkiingDate</label>
+		<input asp-for="BokkiingDate" />
+	</div>
+	<div>
+		<label>NumberOfSeats</label>
+		<input asp-for="NumberOfSeats" />
+	</div>
+	<div>
+		<select asp-for="UserId">
+			@foreach (var a in Model.users)
+			{
+				<option value="@a.UserId">@a.Name</option>
+			}
+		</select>
+	</div>
+	<div>
+		<select asp-for="ShowTimeId">
+			@foreach (var a in Model.showtimes)
+			{
+				<option value="@a.ShowTimeId">@a.ShowTimeId</option>
+			}
+		</select>
+	</div>
+	<div>
+		<button type="submit">
+			save
+		</button>
+	</div>
+</form>

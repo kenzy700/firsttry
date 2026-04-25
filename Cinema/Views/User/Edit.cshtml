@@ -1,0 +1,17 @@
+﻿@model User
+<form method="post" asp-action="Edit">
+	<input type="hidden" asp-for="UserId" />
+	<div>
+		<label>Name</label>
+		<input asp-for="Name" />
+	</div>
+	<div>
+		<label>Phone</label>
+		<input asp-for="Phone" />
+	</div>
+	<div>
+		<button type="submit">
+			save
+		</button>
+	</div>
+</form>

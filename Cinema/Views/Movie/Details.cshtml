@@ -1,0 +1,26 @@
+﻿@model Movies
+<h2>Details</h2>
+<table>
+	<tr>
+		<th>MoviesId</th>
+		<td>@Model.MoviesId</td>
+	</tr>
+	<tr>
+		<th>Title</th>
+		<td>@Model.Title</td>
+	</tr>
+	<tr>
+		<th>Genre</th>
+		<td>@Model.Genre</td>
+	</tr>
+	<tr>
+		<th>Duration</th>
+		<td>@Model.Duration</td>
+	</tr>
+	<tr>
+		<th>RealeseYear</th>
+		<td>@Model.RealeseYear</td>
+	</tr>
+
+</table>
+<a asp-action="Index">Go to list</a>
